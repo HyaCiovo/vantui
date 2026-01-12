@@ -182,6 +182,38 @@
     webpack "^5.78.0"
     webpack-dev-server "^4.13.2"
 
+"@antmjs/doc@^2.4.1":
+  version "2.4.2"
+  resolved "https://registry.npmmirror.com/@antmjs/doc/-/doc-2.4.2.tgz#544de61e8b898e49598bc27cd391c3a0a07fdccd"
+  integrity sha512-Xt+uSstGMRpAXijNd/tGgt7t78QuEWgifIfZvQCSakI37x4/aYOWvqwV6RjoMMqrVIAJ0iSB5vodEnHGQlQgjw==
+  dependencies:
+    "@swc/core" "^1.3.60"
+    "@swc/wasm" "^1.3.60"
+    "@types/react-dom" "^18.0.11"
+    ast-to-markdown "^1.0.0"
+    chokidar "^3.5.3"
+    classnames "^2.3.2"
+    cookiejs "^2.1.3"
+    css-loader "^6.7.3"
+    flexsearch "^0.7.31"
+    glob "10.2.6"
+    highlight.js "^11.7.0"
+    html-webpack-plugin "^5.5.0"
+    less "^4.1.3"
+    less-loader "^11.1.0"
+    markdown-it "^13.0.1"
+    markdown-to-ast "^6.0.3"
+    mini-css-extract-plugin "^2.7.5"
+    postcss-loader "^7.2.4"
+    react-hot-toast "^2.4.0"
+    style-loader "^3.3.2"
+    style-resources-loader "^1.5.0"
+    swc-loader "^0.2.3"
+    vue "^3.0.0"
+    vue-loader "^17.1.0"
+    webpack "^5.78.0"
+    webpack-dev-server "^4.13.2"
+
 "@antmjs/eslint@^2.3.20":
   version "2.3.20"
   resolved "https://registry.npmjs.org/@antmjs/eslint/-/eslint-2.3.20.tgz#3903b82abaad3fdad45a245371900de28461fe6e"
@@ -239,10 +271,10 @@
     stylelint-config-prettier "^9.0.4"
     stylelint-config-standard "^29.0.0"
 
-"@antmjs/types@^2.3.28":
-  version "2.3.28"
-  resolved "https://registry.npmmirror.com/@antmjs/types/-/types-2.3.28.tgz#d374a947898e68b4399e82a27ed824755a0fcba4"
-  integrity sha512-npnfrWkPqEWrT+NtSTjyYRZ6JQh78VPPObD+VbAxuAoEyWqV3EPXuVNvCPD4QjWXnbM2cHSd1PwHV2RRR1QFmQ==
+"@antmjs/types@^2.4.1":
+  version "2.4.2"
+  resolved "https://registry.npmmirror.com/@antmjs/types/-/types-2.4.2.tgz#4d5b724c19c58f6c20261cfecba366a8cddb07b1"
+  integrity sha512-2zx4OoEEC4rDfa41gUXCw6LJh2TB2kozzk71QLSIkJOa+3huVQtAGLj8/E0r+oSq3kQeM2nU/qI7BlOlfhDfXA==
 
 "@antmjs/utils@2.3.3":
   version "2.3.3"
@@ -17635,6 +17667,25 @@ trough@^1.0.0:
   version "1.0.5"
   resolved "https://registry.npmmirror.com/trough/-/trough-1.0.5.tgz"
   integrity sha512-rvuRbTarPXmMb79SmzEp8aqXNKcK+y0XaB298IXueQ8I2PsrATcPBCSPyK/dDNa2iWOhKlfNnOjdAOTBU/nkFA==
+
+ts-node@10.8.1:
+  version "10.8.1"
+  resolved "https://registry.npmmirror.com/ts-node/-/ts-node-10.8.1.tgz#ea2bd3459011b52699d7e88daa55a45a1af4f066"
+  integrity sha512-Wwsnao4DQoJsN034wePSg5nZiw4YKXf56mPIAeD6wVmiv+RytNSWqc2f3fKvcUoV+Yn2+yocD71VOfQHbmVX4g==
+  dependencies:
+    "@cspotcode/source-map-support" "^0.8.0"
+    "@tsconfig/node10" "^1.0.7"
+    "@tsconfig/node12" "^1.0.7"
+    "@tsconfig/node14" "^1.0.0"
+    "@tsconfig/node16" "^1.0.2"
+    acorn "^8.4.1"
+    acorn-walk "^8.1.1"
+    arg "^4.1.0"
+    create-require "^1.1.0"
+    diff "^4.0.1"
+    make-error "^1.1.1"
+    v8-compile-cache-lib "^3.0.1"
+    yn "3.1.1"
 
 ts-node@^10.8.1:
   version "10.9.1"
